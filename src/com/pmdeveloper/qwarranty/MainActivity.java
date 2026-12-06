@@ -235,11 +235,12 @@ public class MainActivity extends Activity implements ProEntitlementManager.List
         row.setClipChildren(false);
 
         FrameLayout logo = new FrameLayout(this);
-        logo.setBackground(WarrantyTheme.luminousPill(this, 13));
         logo.setElevation(dp(8));
-        logo.addView(WarrantyTheme.vectorIcon(this, R.drawable.ic_shield_check, 20, Color.WHITE),
-                new FrameLayout.LayoutParams(dp(20), dp(20), Gravity.CENTER));
-        row.addView(logo, new LinearLayout.LayoutParams(dp(42), dp(42)));
+        ImageView logoImg = new ImageView(this);
+        logoImg.setImageResource(R.drawable.ic_app_logo_3d);
+        logoImg.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        logo.addView(logoImg, new FrameLayout.LayoutParams(dp(44), dp(44)));
+        row.addView(logo, new LinearLayout.LayoutParams(dp(44), dp(44)));
         row.addView(spaceH(10));
 
         LinearLayout titles = new LinearLayout(this);
@@ -562,8 +563,11 @@ public class MainActivity extends Activity implements ProEntitlementManager.List
             empty.setOrientation(LinearLayout.VERTICAL);
             empty.setGravity(Gravity.CENTER);
             WarrantyTheme.applyGlassDepth(empty, 20, lightTheme, 8);
-            empty.setPadding(dp(20), dp(28), dp(20), dp(28));
-            empty.addView(WarrantyTheme.vectorIcon(this, R.drawable.ic_shield_check, 34, WarrantyTheme.primary(lightTheme)));
+            empty.setPadding(dp(20), dp(26), dp(20), dp(26));
+            ImageView hero3d = new ImageView(this);
+            hero3d.setImageResource(R.drawable.ic_app_logo_3d);
+            hero3d.setScaleType(ImageView.ScaleType.FIT_CENTER);
+            empty.addView(hero3d, new LinearLayout.LayoutParams(dp(74), dp(74)));
             empty.addView(spaceV(10));
             TextView et = new TextView(this);
             et.setText(t(currentPage == PAGE_EXPIRING
