@@ -94,12 +94,16 @@ public final class AppLang {
         m.put("Protect every receipt before the thermal ink fades — unlimited scans, claim PNG cards & CSV vault export.", "เก็บใบเสร็จสำคัญก่อนหมึกจางหาย — สแกนไม่จำกัด ส่งออกการ์ดเคลมประกัน PNG และบัญชี CSV ครบจบ");
         m.put("Unlimited thermal receipt & warranty card OCR scans", "สแกนใบเสร็จความร้อนและใบรับประกันได้ไม่จำกัด");
         m.put("1-tap Warranty Claim PNG packet & full CSV asset export", "ส่งออกใบสรุปเคลมประกัน PNG และไฟล์ CSV แตะเดียว");
-        m.put("100% private offline vault — zero ads or cloud tracking", "ตู้เซฟส่วนตัวออฟไลน์ 100% ไม่มีโฆษณาหรือติดตามข้อมูล");
+        m.put("Ad-free forever — 100% private offline vault", "ตู้เซฟส่วนตัวออฟไลน์ 100% ไร้โฆษณาถาวร");
         m.put("Buy Lifetime Pro (%s)", "ซื้อสิทธิ์ Pro ตลอดชีพ (%s)");
 
         m.put("Checking Play Store...", "กำลังตรวจสอบ Play Store...");
         m.put("Play Store unavailable offline — check connection to buy or restore", "ไม่สามารถเชื่อมต่อ Play Store ได้ — กรุณาเช็กอินเทอร์เน็ตเพื่อซื้อหรือกู้คืนสิทธิ์");
         m.put("Pro license restored!", "กู้คืนสิทธิ์ Pro เรียบร้อยแล้ว!");
+        m.put("Pro unlocked!", "ปลดล็อกสิทธิ์ Pro เรียบร้อยแล้ว!");
+        m.put("Watch Ad for +2 Free Credits", "ดูโฆษณาสั้น รับเพิ่ม +2 ครั้งฟรี");
+        m.put("Earned +2 free credits!", "รับสิทธิ์เพิ่มฟรี +2 ครั้งแล้ว!");
+        m.put("Ad loading... please try again in a moment", "กำลังโหลดโฆษณา กรุณาลองอีกครั้งสักครู่");
         m.put("No previous purchase found for this Google account", "ไม่พบประวัติการสั่งซื้อในบัญชี Google นี้");
         m.put("Camera permission is required to scan receipts", "ต้องอนุญาตใช้กล้องเพื่อถ่ายรูปใบเสร็จ");
         m.put("Daily free limit (5/5) reached — Unlock Pro for unlimited scans", "ใช้สิทธิ์สแกนฟรีครบ 5 ครั้งวันนี้แล้ว — ปลดล็อก Pro เพื่อสแกนไม่จำกัด");
